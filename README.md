@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # CS50
 =======
 # PulseDay
