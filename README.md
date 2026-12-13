@@ -34,7 +34,7 @@ Many productivity tools become overly complex, requiring nested workspaces, rigi
 
 ## How to Run Locally
 
-1. Navigate to the `project/` directory.
+1. Navigate to the directory.
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
