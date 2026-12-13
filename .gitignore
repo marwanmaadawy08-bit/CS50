@@ -1,5 +1,22 @@
-﻿__pycache__/
-*.pyc
-*.db
+﻿# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
 .venv/
 venv/
+ENV/
+env/
+
+# SQLite database & local runtime files
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Editor & OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
